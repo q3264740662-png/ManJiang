@@ -1,0 +1,46 @@
+ManJiang dependencies • dependency notices
+The app uses the unmodified, dynamically loaded Qt Core, Gui and Widgets libraries,
+PySide6 Essentials and Shiboken 6.8.3 under LGPL v3. Copyright The Qt Company Ltd.
+LGPL-3 and GPL-3 are included. Users can replace these libraries and may reverse
+engineer for debugging modifications to those libraries. Corresponding source:
+https://download.qt.io/archive/qt/6.8/6.8.3/submodules/qtbase-everywhere-src-6.8.3.tar.xz
+https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.8.3-src/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.8.3
+
+Python embeddable 3.11.9, Python Software Foundation, see runtime/LICENSE.txt.
+https://www.python.org/downloads/release/python-3119/
+Python dependencies and code in runtime/Lib/site-packages retain license notices
+in each package and its .dist-info folder. This includes NumPy, OpenCV, Pillow,
+packaging, flatbuffers, ONNX Runtime and Shiboken.
+OpenCV 4.11: https://github.com/opencv/opencv/tree/4.11.0
+PaddleOCR PP-OCRv4 detector, English, Japanese and Korean recognizers (Apache-2.0).
+Copyright PaddlePaddle Authors. ONNX models courtesy of RapidAI / RapidOCR.
+https://github.com/PaddlePaddle/PaddleOCR
+https://github.com/RapidAI/RapidOCR
+https://www.modelscope.cn/models/RapidAI/RapidOCR
+ChillRoundM v1.805, © 2023 ChillType, SIL OFL 1.1 (ChillRound.txt).
+https://github.com/Warren2060/ChillRound/releases/tag/v1.805
+
+
+InkLeaf 1.2 UI design reference
+Magic UI, https://github.com/magicuidesign/magicui
+The Qt-based editor implements its own dot texture, hover lighting, button
+animation and line icons. No Magic UI web components or assets are included.
+
+Korean PP-OCRv4 recognizer (RapidAI/RapidOCR v3.10.0, Apache 2.0)
+https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/rec/korean_PP-OCRv4_rec_mobile.onnx
+InkLeaf Hangul is a renamed Korean and ASCII subset of Noto Sans CJK KR Regular,
+© 2014–2021 Adobe. Distributed under SIL OFL 1.1. See Hangul-OFL.txt.
+NLLB-200 distilled 600M int8: non-commercial use only, see NLLB.txt.
+SentencePiece 0.2.1, Google LLC, Apache 2.0. https://github.com/google/sentencepiece
+CTranslate2 4.6.0, OpenNMT, MIT. https://github.com/OpenNMT/CTranslate2
+PyYAML 6.0.2 and setuptools 75.8.2: see .dist-info license files in runtime/Lib/site-packages.
+
+InkLeaf 1.4 • Offline dialogue matching
+Multilingual MiniLM sentence encoder, sentence-transformers team (Apache 2.0).
+Original model_quint8_avx2.onnx and sentencepiece.bpe.model, renamed
+match.onnx and match.spm. Model revision and weights:
+https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42
+PaddleOCR PP-OCRv4 Chinese recognition (Apache 2.0), RapidAI conversion:
+https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/rec/ch_PP-OCRv4_rec_mobile.onnx
+See Apache-2.0.txt. No ChatGPT or Gemini clients or API keys included.

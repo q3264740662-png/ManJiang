@@ -1,0 +1,10 @@
+NLLB-200 distilled 600M — © Meta Platforms, Inc. and contributors.
+Model: https://huggingface.co/facebook/nllb-200-distilled-600M
+Int8 CTranslate2 conversion by JustFrederik:
+https://huggingface.co/JustFrederik/nllb-200-distilled-600M-ct2-int8
+Licensed under Creative Commons Attribution-NonCommercial 4.0 International.
+https://creativecommons.org/licenses/by-nc/4.0/
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+The conversion was partitioned for offline transfer. The app reconstructs the
+same bytes. For non-commercial use only. Provided without warranty.
+This work is not affiliated with or endorsed by Meta or the converter.
